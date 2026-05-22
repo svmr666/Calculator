@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="Container">
+      <div class="time">
+        <div class="clock" onclick="clockNow()">9:41</div>
+        <img src="Container.png" alt="wifi" class="wifi" />
+      </div>
+
+      <div id="display">0</div>
+
+      <div class="numberContainer">
+        <div class="buttonBackground" onclick="clearDisplay()">AC</div>
+        <div class="buttonBackground" onclick="toggleSign()">+/-</div>
+        <div class="buttonBackground" onclick="operator('%')">%</div>
+        <div class="buttonBackground1" onclick="operator('÷')">÷</div>
+
+        <div class="buttonBackground2" onclick="appendToDisplay('7')">7</div>
+        <div class="buttonBackground2" onclick="appendToDisplay('8')">8</div>
+        <div class="buttonBackground2" onclick="appendToDisplay('9')">9</div>
+        <div class="buttonBackground1" onclick="operator('x')">x</div>
+
+        <div class="buttonBackground2" onclick="appendToDisplay('4')">4</div>
+        <div class="buttonBackground2" onclick="appendToDisplay('5')">5</div>
+        <div class="buttonBackground2" onclick="appendToDisplay('6')">6</div>
+        <div class="buttonBackground1" onclick="operator('-')">-</div>
+
+        <div class="buttonBackground2" onclick="appendToDisplay('1')">1</div>
+        <div class="buttonBackground2" onclick="appendToDisplay('2')">2</div>
+        <div class="buttonBackground2" onclick="appendToDisplay('3')">3</div>
+        <div class="buttonBackground1" onclick="operator('+')">+</div>
+
+        <div class="buttonBackground3" onclick="appendToDisplay('0')">0</div>
+        <div class="buttonBackground2" onclick="appendToDisplay('.')">.</div>
+        <div class="buttonBackground1" onclick="result()">=</div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
